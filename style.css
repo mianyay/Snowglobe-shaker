@@ -77,5 +77,5 @@ button:hover {
 }
 
 .globe.shaking {
-    animation: shae 600ms ease;
+    animation: shake 600ms ease;
 }
