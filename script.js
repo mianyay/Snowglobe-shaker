@@ -3,11 +3,14 @@ const button = document.querySelector("#shake");
 const message = document.querySelector("#message");
 
 const messages = [
-    "Yay!",
-    "Hi",
-    "Hello",
-    "Yum",
-    "Hey",
+    "May you have a Merry Christmas and a Happy New Year!",
+    "Have a jolly holiday!",
+    "Hope you have a happy holiday season",
+    "May your days be merry and bright",
+    "Seasonal greetings!",
+    "Wishing you a peaceful and joyful holiday season",
+    "Warm wishes for Christmas",
+    "Enjoy a festive and merry Christmas"
 ];
 
 button.addEventListener("click", () => {
@@ -16,6 +19,6 @@ button.addEventListener("click", () => {
 
     const pick = Math.floor(Math.random() * messages.length);
     message.textContent = messages[pick]
-})
+});
 
 
