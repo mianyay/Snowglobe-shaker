@@ -1,4 +1,9 @@
-* {font-family: "Pixelify Sans", sans-serif;;}
+* {font-family: "Pixelify Sans", sans-serif;}
+
+:root {
+    --dark: #3f95ae;
+    --green: #45ab69;
+}
 
 body {
     margin: 0;
@@ -19,17 +24,18 @@ main {
 }
 
 h1 {
-    color: #235fd4;
+    color: var(--dark);
+    text-decoration: underline;
     font-size: 2.5rem;
 }
 
 .start_message {
-    color: #df5034;
+    color: var(--green);
 }
 
 .globe_card {
-    background: #fdf7e8;
-    border: 2px solid #235fd4;
+    background: #f1fcfb;
+    border: 2px solid var(--dark);
     padding: 2rem;
     display: flex;
     flex-direction: column;
@@ -42,10 +48,9 @@ h1 {
 }
 
 .globe {
-    width: 12rem;
-    height: 12rem;
+    width: 20rem;
+    height: 20rem;
     border-radius: 50%;
-    background: radial-gradient(circle at 30% 25%, #cfe6ff 65%, #9dc4ef);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -58,7 +63,7 @@ h1 {
 button {
     font: inherit;
     color: #ffffff;
-    background: #df5034;
+    background: var(--green);
     border: none;
     padding: 0.75rem 1.5rem;
     cursor: pointer;
@@ -66,7 +71,7 @@ button {
 }
 
 button:hover {
-    background: #a43835;
+    background: #35805f;
     transform: scale(1.05);
 }
 
