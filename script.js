@@ -1,6 +1,7 @@
 const globe = document.querySelector("#globe");
 const button = document.querySelector("#shake");
 const message = document.querySelector("#message");
+const snow = document.querySelector("#snow");
 
 const messages = [
     "May you have a Merry Christmas and a Happy New Year!",
@@ -20,5 +21,22 @@ button.addEventListener("click", () => {
     const pick = Math.floor(Math.random() * messages.length);
     message.textContent = messages[pick]
 });
+
+const snowflake_amount = 180;
+for (let a = 0; a < snowflake_amount; a++) {
+    const snowflake = document.createElement("div")
+    snowflake.classList.add("snowflake");
+
+    const size = Math.random() * 8 + 4;
+    snowflake.style.width = size + "px";
+    snowflake.style.height = size + "px";
+    snowflake.style.left = Math.random() * 100 + "vw";
+    snowflake.style.opacity = Math.random() * 0.5 + 0.5;
+    snowflake.style.animationDuration = Math.random() * 5 + 5 + "s"
+
+    snow.appendChild(snowflake)
+}
+
+
 
 

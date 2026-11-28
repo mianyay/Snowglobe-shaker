@@ -86,3 +86,25 @@ button:hover {
 .globe.shaking {
     animation: shake 600ms ease;
 }
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    background: white;
+    border-radius: 50%;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {transform: translateY(0) translateX(0);}
+    50% {transform: translateY(55vh) translateX(20px);}
+    100% {transform: translateY(110vh) translateX(-10px);}
+}
