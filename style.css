@@ -98,6 +98,12 @@ button:hover {
     z-index: 5;
 }
 
+@keyframes fall {
+    0% {transform: translateY(0) translateX(0);}
+    50% {transform: translateY(55vh) translateX(20px);}
+    100% {transform: translateY(110vh) translateX(-10px);}
+}
+
 .snowflake {
     position: absolute;
     top: -20px;
@@ -106,8 +112,29 @@ button:hover {
     animation: fall linear infinite;
 }
 
-@keyframes fall {
-    0% {transform: translateY(0) translateX(0);}
-    50% {transform: translateY(55vh) translateX(20px);}
-    100% {transform: translateY(110vh) translateX(-10px);}
+@keyframes float {
+    0%, 100% {transform: translateY(0);}
+    50% {transform: translateY(-20px);}
+}
+
+@keyframes run {
+    0% {transform: translateX(-100%);}
+    50%, 100% {transform: translateX(100vw);}
+}
+
+.reindeer {
+    width: 200px;
+    height: 200px;
+    z-index: 2;
+    animation: run 15s linear infinite;
+    left: 0;
+    bottom: 0;
+    position: fixed;
+    pointer-events: none;
+}
+
+.reindeer img {
+    width: 100%;
+    display: block;
+    animation: float 0.5s ease-in-out infinite;
 }
