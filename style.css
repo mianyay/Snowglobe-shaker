@@ -44,6 +44,7 @@ h1 {
     -webkit-box-shadow: 0px 0px 242px 40px rgba(45, 255, 196, 0.2);
     -moz-box-shadow: 0px 0px 242px 40px rgba(45, 255, 196, 0.2);
     box-shadow: 0px 0px 242px 40px rgba(45, 255, 196, 0.2);
+    border-radius: 10px;
 }
 
 #message {
@@ -76,6 +77,7 @@ button {
     border: none;
     padding: 0.75rem 1.5rem;
     cursor: pointer;
+    border-radius: 5px;
     transition: background 150ms ease, transform 150ms ease;
 }
 
