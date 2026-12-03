@@ -147,6 +147,18 @@ button:hover {
     animation: float 0.5s ease-in-out infinite;
 }
 
+@keyframes light-up {
+    0%, 100% {
+        opacity: 1;
+        filter: brightness(1.2);
+    }
+
+    50% {
+        opacity: 0.55;
+        filter: brightness(0.9);
+    }
+}
+
 .light {
     z-index: 2;
     position: fixed;
@@ -159,4 +171,5 @@ button:hover {
     background-position: top center;
     background-size: auto 100%;
     pointer-events: none;
+    animation: light-up 2s ease-in-out infinite;
 }
