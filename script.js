@@ -20,6 +20,8 @@ button.addEventListener("click", () => {
 
     const pick = Math.floor(Math.random() * messages.length);
     message.textContent = messages[pick]
+
+    snow_storm()
 });
 
 const snowflake_amount = 180;
@@ -35,6 +37,29 @@ for (let a = 0; a < snowflake_amount; a++) {
     snowflake.style.animationDuration = Math.random() * 5 + 5 + "s"
 
     snow.appendChild(snowflake)
+}
+
+function snow_storm() {
+    const storm = 200;
+
+    for (let a = 0; a < storm; a++) {
+        const snowflake = document.createElement("div");
+        snowflake.classList.add("snowflake");
+
+        const size = Math.random() * 8 + 4;
+        snowflake.style.width = size + "px";
+        snowflake.style.height = size + "px";
+        snowflake.style.left = Math.random() * 100 + "vw";
+        snowflake.style.opacity = Math.random() * 0.5 + 0.5;
+
+        snowflake.style.animationDuration = Math.random() * 1.5 + 1.5 + "s";
+        snowflake.style.animationDelay = Math.random() * 0.5 + "s";
+        snowflake.style.animationIterationCount = "1"
+
+        snowflake.addEventListener("animationend", () => snowflake.remove());
+
+        snow.appendChild(snowflake);
+    }
 }
 
 
