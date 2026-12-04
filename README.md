@@ -26,7 +26,8 @@ Download the files and open index.html in a browser.
 ## Screenshots
 <img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/93c53573-3df1-41d3-a038-1ec08680a1d0" />
 <img width="1907" height="901" alt="image" src="https://github.com/user-attachments/assets/0efb1723-c118-4935-a136-a3ab17825c16" />
-
+<img width="1902" height="874" alt="image" src="https://github.com/user-attachments/assets/1670193e-cce8-43fc-962b-698ad9c58d3f" />
+<img width="936" height="260" alt="image" src="https://github.com/user-attachments/assets/f551af88-1049-4a9d-9e85-c02602521424" />
 
 ## Credits
 https://snowglobe.hackclub.com/html-css-js
